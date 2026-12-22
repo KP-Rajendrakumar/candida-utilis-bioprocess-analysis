@@ -1,10 +1,11 @@
 # Data
 
-Keep original workbooks unchanged. Raw data are not publicly distributed until source and redistribution permission are confirmed.
+## Raw dataset
 
-## Local-only layout
+- [Original Excel workbook](raw/Candida_utilis_raw_dataset.xlsx): experimental data for the Candida utilis bioprocess analysis project. The workbook is preserved unchanged.
 
-- `raw/`: original source files (do not commit without permission).
-- `processed/`: reviewed, table-specific working copies (do not publish without permission).
+## Working data
 
-Record source, units, sheet names and any transformations before using data in analysis. Do not overwrite originals.
+- `processed/`: reviewed, table-specific working copies, when available.
+
+Record source attribution, units, sheet names and transformations before analysis. Keep the original workbook unchanged.
