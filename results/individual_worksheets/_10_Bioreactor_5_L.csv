@@ -1,0 +1,45 @@
+﻿The CU_GA39 mutant inoculum was transferred into 400 mL of PDB medium,,,,,,,,,,,,,,,,,,,
+Medium,g/L,,for 4 L,,,,,,,,,,,,,,,,
+Molasses,121.033,,484.132,,,,,,,,,,,,,,,,
+Ammonium sulfate,11.203,,44.812,,,,,,,,,,,,,,,,
+YNB,1.7,,6.8,,,,,,,,,,,,,,,,
+Antifoam C 0.5%,5,,20,,,,,,,,,,,,,,,,
+pH,5,,,,,,,,,,,,,,,,,,
+Inoculum,,,400,mL,,,,,,,,,,,,,,,
+YNB solution,,,400,mL,Experiment results in 5 L bioreactor,,,,,,,,,,,,,,
+water,,,2715.868,,,,,,Inoculum  3.3*10^8,Candida Utilis GA39 mutant,,,,,,,,,
+An additional 1% Antifoam C emulsion solution (200 mL) was prepared by dissolving 20 g of antifoam and adding water to a final volume of 200 mL,,,,,1st measurement after starting the bioreactor,,,Measurement 2,,,Measurement 3,,,Measurement 4,,,Measurement 5,,
+Prepared 3M HCl,,,,,,,,,,08:00:00,,,17:00:00,,,08:00:00,,,17:00:00
+Prepared 3M NaOH,,,,,Fermentation hour:,,0,Fermentation hour:,,16,Fermentation hour:,,25,Fermentation hour:,,40,Fermentation hour:,,51.2
+,,,,,Before,After,g/l,Before,After,g/l,Before,After,g/l,Before,After,g/l,Before,After,g/l
+Parameters to be provided,Set point,Mode,,,0.9567,0.9592,2.5000000000000577,0.9605,0.9745,14.000000000000012,0.9484,0.9714,23.00000000000002,0.9624,0.9827,20.299999999999983,0.9536,0.9751,21.499999999999964
+ph,5,auto,with 3 M NaOH and 3 M HCl.,,0.9572,0.9608,3.5999999999999366,0.9506,0.9652,14.599999999999946,0.9652,0.9895,24.3000000000001,0.9479,0.969,21.10000000000001,0.9618,0.9826,20.80000000000004
+dissolved oxygen,30,auto,,,0.9574,0.9607,3.2999999999999696,0.9478,0.9606,12.800000000000033,0.9595,0.9838,24.29999999999999,0.9577,0.9789,21.199999999999996,0.9618,0.9816,19.80000000000004
+temperature,30,auto,,,average,,3.133333333333321,average,,13.799999999999997,average,,23.866666666666703,average,,20.866666666666664,average,,20.700000000000014
+foam control,on,auto,C emulsion solution,,Number of cells:,,,Number of cells:,,739200000,Number of cells:,,1542000000,Number of cells:,,1663000000,Number of cells:,,1966000000
+,,,,,Standard deviation,,0.5686240703076725,Standart deviation,Standard deviation,0.9165151389911281,Standard deviation,,0.7505553499465273,Standard deviation,,0.4932882862316351,Standard deviation,,0.8544003745317178
+From the beginning of fermentation,min,max,,,Measurement 6,,,Measurement 7,,,Measurement 8,,,Measurement 9,,,,,
+agitation speed,300,650,,,,,08:00:00,,,17:00:00,,,08:00:00,,,17:00:00,,,
+air flow rate,2.5,3.5,,,Fermentation hour:,,69.2,Fermentation hour:,,,Fermentation hour:,,,Fermentation hour:,,,,,
+,,,,,Before,After,g/l,Before,After,g/l,Before,After,g/l,Before,After,g/l,,,
+From 03.06. 9:30,min,max,,,0.9635,0.9842,20.69999999999994,,,0,,,0,,,0,,,
+agitation speed,300,750,,,0.9627,0.983,20.299999999999983,,,0,,,0,,,0,,,
+air flow rate,2.5,5,,,0.9659,0.9848,18.900000000000027,,,0,,,0,,,0,,,
+O2 flow rate,0,1.5,,,average,,19.96666666666665,average,,0,average,,0,average,,0,,,
+From 03.06.12:00,min,max,,,Number of cells:,,2182000000,Number of cells:,,,Number of cells:,,,Number of cells:,,,,,
+,300,800,,,Standard deviation,,0.9451631252504797,,,,,,,,,,,,
+,2.5,6,,,,,,,,,,,,,,,,,
+,0,,,,,,Results,,,,,,,,,,,,
+,,,,,number of Cells,,Biomass g/L,Protein %,Protein g/l,,,,,,Protein content % of biomass (in duplicate),,,,
+,,,,,,,3.133333333333321,0,0,,1st measurement,,,,,,,,
+,,,,,739200000,,13.799999999999997,45.3,1.4193999999999942,,2nd measurement,,,,44.5,2nd measurement,,,
+,,,,,1542000000,,23.866666666666703,48.15,6.6446999999999985,,3rd measurement,,,,46.1,,,,
+,,,,,1663000000,,20.866666666666664,50.45,12.040733333333353,,4th measurement,,,,47.9,3rd measurement,,,
+,,,,,1966000000,,20.700000000000014,49.2,10.266399999999999,,5th measurement,,,,48.4,,,,
+,,,,,2182000000,,19.96666666666665,52.2,10.805400000000008,,6th measurement,,,,49.6,4th measurement,,,
+,,,,,,,,,,,,,,,51.3,,,,
+,,,,,,,,,,,,,,,48,5th measurement,,,
+,,,,,,,,,,,,,,,50.4,,,,
+,,,,,,,,,,,,,,,51.1,6th measurement,,,
+,,,,,,,,,,,,,,,53.3,,,,
+Sucrose consumption during C. utilis bioreactor cultivation,,,,,,,,,,,,,,,,,,,
