@@ -1,0 +1,45 @@
+﻿"The effect of amino acid biosynthesis inhibitors S-(2-aminoethyl)-L-cysteine (AEC), L-methionine sulfoximine (MSO), and glufosinate-ammonium (GA) - on C. utilis growth was evaluated by measuring optical density (OD) over time at different inhibitor concentrations",,,,,,
+OD values of C. utilis at different concentrations of the AEC inhibitor,,,,,,
+"AEC conc., M",Optical Density,,,,,
+,0,17,90.0,113.0,137.0,160.0
+0,0.0127,1.2619,1.9928,2.0672,2.1626,2.2411
+0.0005,0.0171,0.1678,1.8346,1.9834,2.0692,2.1379
+0.001,0.0156,0.1572,1.7608,1.9041,1.9746,2.0308
+0.005,0.0161,0.1241,1.8078,1.855,1.9108,1.9497
+0.01,0.0184,0.118,1.7737,1.828,1.8746,1.9064
+0.05,0.0152,0.0973,1.7418,1.8241,1.8669,1.897
+0.1,0.0134,0.0868,1.7417,1.8017,1.8362,1.865
+0.2,0.0126,0.0686,1.8145,1.82,1.8563,1.883
+0.4,0.0091,0.0555,1.77,1.8289,1.8609,1.8909
+OD values of C. utilis at different concentrations of the MSO inhibitor,,,,,,
+"MSO conc., M",Optical Density,,,,,
+,0,17,90.0,113.0,137.0,160.0
+0,0.027,1.865,1.916,1.96,2.003,2.038
+0.0005,0.022,1.821,1.893,1.925,1.965,2.013
+0.001,0.026,1.86,1.911,1.952,1.997,2.035
+0.005,0.024,1.794,1.882,1.928,1.965,2.001
+0.01,0.027,1.833,1.915,1.963,1.997,2.03
+0.05,0.033,1.604,1.705,1.774,1.832,1.906
+0.1,0.025,1.679,1.802,1.895,1.931,1.974
+0.2,0.022,1.594,1.728,1.851,1.884,1.939
+0.3,0.019,1.551,1.694,1.784,1.844,1.913
+OD values of C. utilis at different concentrations of the GA inhibitor,,,,,,
+"GA conc., M",Optical Density,,,,,
+,0,17,90.0,113.0,137.0,160.0
+0,0.014,1.31,1.975,2.041,2.07,2.148
+0.0005,0.014,0.37,1.178,1.457,1.705,1.751
+0.001,0.014,0.296,0.765,1.236,1.468,1.563
+0.005,0.013,1.294,1.975,2.06,2.121,2.192
+0.01,0.013,0.014,0.106,0.221,0.308,0.334
+0.05,0.012,0.003,-0.01,-0.011,-0.005,0.024
+0.1,0.011,0.002,-0.009,-0.008,-0.01,-0.001
+0.2,0.008,0.005,-0.012,-0.011,-0.007,0.002
+0.4,0.009,0.006,-0.008,-0.01,-0.01,-0.011
+"Based on the inhibition results, it was decided to use a 0.4 M GA concentration for further mutant screening.",,,,,,
+Effect of GA concentration on cell concentration and optical density,,,,,,
+"GA conc., M","Cell concentration, cells/mL",Optical Density,,,,
+0,2.17E+08,1.733,,,,
+0.2,1.87E+07,0.091,,,,
+0.25,4.88E+06,0.015,,,,
+0.3,4.94E+06,0.007,,,,
+0.35,5.06E+06,0.028,,,,

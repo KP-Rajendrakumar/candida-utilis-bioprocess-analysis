@@ -1,0 +1,16 @@
+﻿Mutagenesis experiment using EMS (ethyl methanesulfonate),,,,,,,,3h,,,2h,
+,,,,,,,,0,0,,0,0.0
+Survival and mortality of cells after EMS treatment at different concentrations and exposure times,,,,,,,,1,8.36,,1,30.65
+,,,,,,,,3,43.61,,2,42.4
+,,,,,,,,5,99.51,,3,63.34
+,,,,,,,,,,,4,98.85
+,,,,,,,,,,,5,100.0
+,,,,,,Standard deviation (SD),,,,,,
+"EMS concentration, %",Plate 1,Plate 2,Plate 3,Average CFU per plate,"Mortality, %",Plate 1,Plate 2,Plate 3,"Mortality, %",SD,,
+0% 2h,784,780,785,783,,,,,,,,
+1% 2h,544,542,543,543,30.65,30.61,30.51,30.83,30.65,1,,
+2% 2h,450,460,443,451,42.4,42.6,41.03,43.57,42.4,8.544003745,,
+3% 2h,290,313,258,287,63.35,63.01,59.87,67.13,63.34,27.62245463,,
+4% 2h,13,6,8,9,98.85,98.34,99.23,98.98,98.85,3.605551275,,
+5% 2h,0,0,0,0,100,100,100,100,100,0,,
+*CFU - colony-forming units,,,,,,,,,,,,
