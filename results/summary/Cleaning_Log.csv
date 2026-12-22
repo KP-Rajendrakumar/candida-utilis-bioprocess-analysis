@@ -1,0 +1,20 @@
+﻿Worksheet,Action,Details
+ 1. Media test Nr1,Whitespace cleanup,13 text cells trimmed.
+ 1. Media test Nr1,Empty rows/columns,5 empty rows and 3 empty columns removed from cleaned copy.
+ 2. Media test Nr2,Whitespace cleanup,32 text cells trimmed.
+ 2. Media test Nr2,Empty rows/columns,7 empty rows and 1 empty columns removed from cleaned copy.
+3. Lethality rate on EMS,Empty rows/columns,4 empty rows and 1 empty columns removed from cleaned copy.
+4. Effect of AA inhibitors,Whitespace cleanup,1 text cells trimmed.
+4. Effect of AA inhibitors,Empty rows/columns,7 empty rows and 1 empty columns removed from cleaned copy.
+5.  Mutant test,Whitespace cleanup,35 text cells trimmed.
+5.  Mutant test,Empty rows/columns,31 empty rows and 0 empty columns removed from cleaned copy.
+ 6.  RSM Nr1,Whitespace cleanup,69 text cells trimmed.
+ 6.  RSM Nr1,Empty rows/columns,28 empty rows and 2 empty columns removed from cleaned copy.
+ 7.  RSM Nr2,Whitespace cleanup,66 text cells trimmed.
+ 7.  RSM Nr2,Empty rows/columns,17 empty rows and 3 empty columns removed from cleaned copy.
+8. RSM Validation,Whitespace cleanup,6 text cells trimmed.
+8. RSM Validation,Empty rows/columns,5 empty rows and 2 empty columns removed from cleaned copy.
+9. Antifoam test,Whitespace cleanup,30 text cells trimmed.
+9. Antifoam test,Empty rows/columns,6 empty rows and 2 empty columns removed from cleaned copy.
+ 10. Bioreactor 5 L,Whitespace cleanup,4 text cells trimmed.
+ 10. Bioreactor 5 L,Empty rows/columns,21 empty rows and 4 empty columns removed from cleaned copy.

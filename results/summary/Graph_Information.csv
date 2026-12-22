@@ -1,0 +1,57 @@
+﻿Worksheet,Graph,Explanation
+ 1. Media test Nr1,_1_Media_test_Nr1_E_histogram.png,Distribution of numeric values in the specified Excel column.
+ 1. Media test Nr1,_1_Media_test_Nr1_M_histogram.png,Distribution of numeric values in the specified Excel column.
+ 1. Media test Nr1,_1_Media_test_Nr1_N_histogram.png,Distribution of numeric values in the specified Excel column.
+ 1. Media test Nr1,_1_Media_test_Nr1_O_histogram.png,Distribution of numeric values in the specified Excel column.
+ 1. Media test Nr1,_1_Media_test_Nr1_P_histogram.png,Distribution of numeric values in the specified Excel column.
+ 1. Media test Nr1,_1_Media_test_Nr1_Q_histogram.png,Distribution of numeric values in the specified Excel column.
+ 1. Media test Nr1,_1_Media_test_Nr1_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+ 2. Media test Nr2,_2_Media_test_Nr2_D_histogram.png,Distribution of numeric values in the specified Excel column.
+ 2. Media test Nr2,_2_Media_test_Nr2_E_histogram.png,Distribution of numeric values in the specified Excel column.
+ 2. Media test Nr2,_2_Media_test_Nr2_F_histogram.png,Distribution of numeric values in the specified Excel column.
+ 2. Media test Nr2,_2_Media_test_Nr2_G_histogram.png,Distribution of numeric values in the specified Excel column.
+ 2. Media test Nr2,_2_Media_test_Nr2_H_histogram.png,Distribution of numeric values in the specified Excel column.
+ 2. Media test Nr2,_2_Media_test_Nr2_I_histogram.png,Distribution of numeric values in the specified Excel column.
+ 2. Media test Nr2,_2_Media_test_Nr2_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+3. Lethality rate on EMS,3_Lethality_rate_on_EMS_K_histogram.png,Distribution of numeric values in the specified Excel column.
+3. Lethality rate on EMS,3_Lethality_rate_on_EMS_N_histogram.png,Distribution of numeric values in the specified Excel column.
+3. Lethality rate on EMS,3_Lethality_rate_on_EMS_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+4. Effect of AA inhibitors,4_Effect_of_AA_inhibitors_D_histogram.png,Distribution of numeric values in the specified Excel column.
+4. Effect of AA inhibitors,4_Effect_of_AA_inhibitors_E_histogram.png,Distribution of numeric values in the specified Excel column.
+4. Effect of AA inhibitors,4_Effect_of_AA_inhibitors_F_histogram.png,Distribution of numeric values in the specified Excel column.
+4. Effect of AA inhibitors,4_Effect_of_AA_inhibitors_G_histogram.png,Distribution of numeric values in the specified Excel column.
+4. Effect of AA inhibitors,4_Effect_of_AA_inhibitors_H_histogram.png,Distribution of numeric values in the specified Excel column.
+4. Effect of AA inhibitors,4_Effect_of_AA_inhibitors_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+5.  Mutant test,5_Mutant_test_C_histogram.png,Distribution of numeric values in the specified Excel column.
+5.  Mutant test,5_Mutant_test_D_histogram.png,Distribution of numeric values in the specified Excel column.
+5.  Mutant test,5_Mutant_test_G_histogram.png,Distribution of numeric values in the specified Excel column.
+5.  Mutant test,5_Mutant_test_K_histogram.png,Distribution of numeric values in the specified Excel column.
+5.  Mutant test,5_Mutant_test_M_histogram.png,Distribution of numeric values in the specified Excel column.
+5.  Mutant test,5_Mutant_test_N_histogram.png,Distribution of numeric values in the specified Excel column.
+5.  Mutant test,5_Mutant_test_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+ 6.  RSM Nr1,_6_RSM_Nr1_C_histogram.png,Distribution of numeric values in the specified Excel column.
+ 6.  RSM Nr1,_6_RSM_Nr1_P_histogram.png,Distribution of numeric values in the specified Excel column.
+ 6.  RSM Nr1,_6_RSM_Nr1_Q_histogram.png,Distribution of numeric values in the specified Excel column.
+ 6.  RSM Nr1,_6_RSM_Nr1_R_histogram.png,Distribution of numeric values in the specified Excel column.
+ 6.  RSM Nr1,_6_RSM_Nr1_S_histogram.png,Distribution of numeric values in the specified Excel column.
+ 6.  RSM Nr1,_6_RSM_Nr1_T_histogram.png,Distribution of numeric values in the specified Excel column.
+ 6.  RSM Nr1,_6_RSM_Nr1_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+ 7.  RSM Nr2,_7_RSM_Nr2_C_histogram.png,Distribution of numeric values in the specified Excel column.
+ 7.  RSM Nr2,_7_RSM_Nr2_H_histogram.png,Distribution of numeric values in the specified Excel column.
+ 7.  RSM Nr2,_7_RSM_Nr2_M_histogram.png,Distribution of numeric values in the specified Excel column.
+ 7.  RSM Nr2,_7_RSM_Nr2_N_histogram.png,Distribution of numeric values in the specified Excel column.
+ 7.  RSM Nr2,_7_RSM_Nr2_O_histogram.png,Distribution of numeric values in the specified Excel column.
+ 7.  RSM Nr2,_7_RSM_Nr2_P_histogram.png,Distribution of numeric values in the specified Excel column.
+ 7.  RSM Nr2,_7_RSM_Nr2_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+8. RSM Validation,8_RSM_Validation_P_histogram.png,Distribution of numeric values in the specified Excel column.
+8. RSM Validation,8_RSM_Validation_Q_histogram.png,Distribution of numeric values in the specified Excel column.
+8. RSM Validation,8_RSM_Validation_R_histogram.png,Distribution of numeric values in the specified Excel column.
+8. RSM Validation,8_RSM_Validation_S_histogram.png,Distribution of numeric values in the specified Excel column.
+8. RSM Validation,8_RSM_Validation_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.
+9. Antifoam test,9_Antifoam_test_G_histogram.png,Distribution of numeric values in the specified Excel column.
+9. Antifoam test,9_Antifoam_test_J_histogram.png,Distribution of numeric values in the specified Excel column.
+9. Antifoam test,9_Antifoam_test_K_histogram.png,Distribution of numeric values in the specified Excel column.
+9. Antifoam test,9_Antifoam_test_L_histogram.png,Distribution of numeric values in the specified Excel column.
+9. Antifoam test,9_Antifoam_test_M_histogram.png,Distribution of numeric values in the specified Excel column.
+9. Antifoam test,9_Antifoam_test_N_histogram.png,Distribution of numeric values in the specified Excel column.
+9. Antifoam test,9_Antifoam_test_numeric_structure.png,Numeric values by worksheet row and Excel column. Different variables may have different units; do not compare color intensity across unrelated measurements.

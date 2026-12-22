@@ -1,0 +1,242 @@
+﻿Worksheet,Excel column,Missing count,Missing percentage
+ 1. Media test Nr1,B,21,67.74
+ 1. Media test Nr1,C,25,80.65
+ 1. Media test Nr1,D,23,74.19
+ 1. Media test Nr1,E,24,77.42
+ 1. Media test Nr1,F,26,83.87
+ 1. Media test Nr1,I,9,29.03
+ 1. Media test Nr1,J,15,48.39
+ 1. Media test Nr1,K,11,35.48
+ 1. Media test Nr1,L,5,16.13
+ 1. Media test Nr1,M,8,25.81
+ 1. Media test Nr1,N,7,22.58
+ 1. Media test Nr1,O,8,25.81
+ 1. Media test Nr1,P,8,25.81
+ 1. Media test Nr1,Q,17,54.84
+ 1. Media test Nr1,R,16,51.61
+ 1. Media test Nr1,S,15,48.39
+ 1. Media test Nr1,T,14,45.16
+ 1. Media test Nr1,U,16,51.61
+ 1. Media test Nr1,V,15,48.39
+ 1. Media test Nr1,W,14,45.16
+ 1. Media test Nr1,X,18,58.06
+ 1. Media test Nr1,Y,18,58.06
+ 2. Media test Nr2,B,5,6.33
+ 2. Media test Nr2,C,30,37.97
+ 2. Media test Nr2,D,8,10.13
+ 2. Media test Nr2,E,10,12.66
+ 2. Media test Nr2,F,10,12.66
+ 2. Media test Nr2,G,9,11.39
+ 2. Media test Nr2,H,36,45.57
+ 2. Media test Nr2,I,31,39.24
+ 2. Media test Nr2,J,28,35.44
+ 2. Media test Nr2,K,31,39.24
+ 2. Media test Nr2,L,31,39.24
+ 2. Media test Nr2,M,30,37.97
+ 2. Media test Nr2,N,31,39.24
+ 2. Media test Nr2,O,42,53.16
+ 2. Media test Nr2,P,36,45.57
+ 2. Media test Nr2,Q,35,44.3
+ 2. Media test Nr2,R,37,46.84
+ 2. Media test Nr2,S,74,93.67
+ 2. Media test Nr2,T,74,93.67
+ 2. Media test Nr2,U,74,93.67
+3. Lethality rate on EMS,B,6,37.5
+3. Lethality rate on EMS,C,9,56.25
+3. Lethality rate on EMS,D,9,56.25
+3. Lethality rate on EMS,E,9,56.25
+3. Lethality rate on EMS,F,9,56.25
+3. Lethality rate on EMS,G,10,62.5
+3. Lethality rate on EMS,H,9,56.25
+3. Lethality rate on EMS,I,10,62.5
+3. Lethality rate on EMS,J,5,31.25
+3. Lethality rate on EMS,K,6,37.5
+3. Lethality rate on EMS,L,10,62.5
+3. Lethality rate on EMS,M,9,56.25
+3. Lethality rate on EMS,N,10,62.5
+4. Effect of AA inhibitors,B,3,6.67
+4. Effect of AA inhibitors,C,6,13.33
+4. Effect of AA inhibitors,D,9,20.0
+4. Effect of AA inhibitors,E,15,33.33
+4. Effect of AA inhibitors,F,15,33.33
+4. Effect of AA inhibitors,G,15,33.33
+4. Effect of AA inhibitors,H,15,33.33
+5.  Mutant test,A,89,57.79
+5.  Mutant test,B,71,46.1
+5.  Mutant test,C,86,55.84
+5.  Mutant test,D,92,59.74
+5.  Mutant test,E,94,61.04
+5.  Mutant test,F,69,44.81
+5.  Mutant test,G,60,38.96
+5.  Mutant test,H,54,35.06
+5.  Mutant test,I,20,12.99
+5.  Mutant test,J,71,46.1
+5.  Mutant test,K,41,26.62
+5.  Mutant test,L,22,14.29
+5.  Mutant test,M,41,26.62
+5.  Mutant test,N,54,35.06
+5.  Mutant test,O,33,21.43
+5.  Mutant test,P,47,30.52
+5.  Mutant test,Q,47,30.52
+5.  Mutant test,R,43,27.92
+5.  Mutant test,S,37,24.03
+5.  Mutant test,T,36,23.38
+5.  Mutant test,U,45,29.22
+5.  Mutant test,V,78,50.65
+5.  Mutant test,W,39,25.32
+5.  Mutant test,X,44,28.57
+5.  Mutant test,Y,63,40.91
+5.  Mutant test,Z,98,63.64
+5.  Mutant test,AA,118,76.62
+5.  Mutant test,AB,118,76.62
+ 6.  RSM Nr1,B,241,98.37
+ 6.  RSM Nr1,C,231,94.29
+ 6.  RSM Nr1,D,212,86.53
+ 6.  RSM Nr1,E,95,38.78
+ 6.  RSM Nr1,F,129,52.65
+ 6.  RSM Nr1,G,155,63.27
+ 6.  RSM Nr1,H,138,56.33
+ 6.  RSM Nr1,I,153,62.45
+ 6.  RSM Nr1,J,164,66.94
+ 6.  RSM Nr1,K,191,77.96
+ 6.  RSM Nr1,L,163,66.53
+ 6.  RSM Nr1,M,188,76.73
+ 6.  RSM Nr1,N,151,61.63
+ 6.  RSM Nr1,O,165,67.35
+ 6.  RSM Nr1,P,176,71.84
+ 6.  RSM Nr1,Q,70,28.57
+ 6.  RSM Nr1,R,86,35.1
+ 6.  RSM Nr1,S,71,28.98
+ 6.  RSM Nr1,T,94,38.37
+ 6.  RSM Nr1,U,96,39.18
+ 6.  RSM Nr1,V,86,35.1
+ 6.  RSM Nr1,W,243,99.18
+ 6.  RSM Nr1,X,204,83.27
+ 6.  RSM Nr1,Y,205,83.67
+ 6.  RSM Nr1,Z,200,81.63
+ 6.  RSM Nr1,AA,240,97.96
+ 6.  RSM Nr1,AB,224,91.43
+ 6.  RSM Nr1,AC,226,92.24
+ 6.  RSM Nr1,AD,226,92.24
+ 6.  RSM Nr1,AE,240,97.96
+ 6.  RSM Nr1,AF,240,97.96
+ 6.  RSM Nr1,AH,145,59.18
+ 6.  RSM Nr1,AI,145,59.18
+ 6.  RSM Nr1,AJ,145,59.18
+ 6.  RSM Nr1,AK,145,59.18
+ 6.  RSM Nr1,AL,145,59.18
+ 6.  RSM Nr1,AM,145,59.18
+ 6.  RSM Nr1,AN,244,99.59
+ 7.  RSM Nr2,B,195,98.98
+ 7.  RSM Nr2,C,183,92.89
+ 7.  RSM Nr2,D,58,29.44
+ 7.  RSM Nr2,E,94,47.72
+ 7.  RSM Nr2,F,143,72.59
+ 7.  RSM Nr2,G,139,70.56
+ 7.  RSM Nr2,H,146,74.11
+ 7.  RSM Nr2,I,154,78.17
+ 7.  RSM Nr2,J,126,63.96
+ 7.  RSM Nr2,K,164,83.25
+ 7.  RSM Nr2,L,88,44.67
+ 7.  RSM Nr2,M,92,46.7
+ 7.  RSM Nr2,N,143,72.59
+ 7.  RSM Nr2,O,142,72.08
+ 7.  RSM Nr2,P,143,72.59
+ 7.  RSM Nr2,Q,143,72.59
+ 7.  RSM Nr2,R,156,79.19
+ 7.  RSM Nr2,S,142,72.08
+ 7.  RSM Nr2,T,157,79.7
+ 7.  RSM Nr2,U,156,79.19
+ 7.  RSM Nr2,V,142,72.08
+ 7.  RSM Nr2,W,157,79.7
+ 7.  RSM Nr2,X,156,79.19
+ 7.  RSM Nr2,Y,157,79.7
+ 7.  RSM Nr2,Z,157,79.7
+ 7.  RSM Nr2,AB,196,99.49
+ 7.  RSM Nr2,AC,185,93.91
+ 7.  RSM Nr2,AD,185,93.91
+ 7.  RSM Nr2,AE,185,93.91
+ 7.  RSM Nr2,AF,185,93.91
+ 7.  RSM Nr2,AG,185,93.91
+ 7.  RSM Nr2,AH,185,93.91
+ 7.  RSM Nr2,AI,191,96.95
+ 7.  RSM Nr2,AK,192,97.46
+ 7.  RSM Nr2,AL,194,98.48
+ 7.  RSM Nr2,AM,194,98.48
+ 7.  RSM Nr2,AN,196,99.49
+ 7.  RSM Nr2,AO,194,98.48
+ 7.  RSM Nr2,AP,194,98.48
+ 7.  RSM Nr2,AQ,194,98.48
+ 7.  RSM Nr2,AR,194,98.48
+ 7.  RSM Nr2,AS,194,98.48
+ 7.  RSM Nr2,AT,194,98.48
+8. RSM Validation,B,11,44.0
+8. RSM Validation,C,16,64.0
+8. RSM Validation,D,17,68.0
+8. RSM Validation,E,22,88.0
+8. RSM Validation,F,20,80.0
+8. RSM Validation,G,21,84.0
+8. RSM Validation,H,22,88.0
+8. RSM Validation,I,22,88.0
+8. RSM Validation,J,22,88.0
+8. RSM Validation,K,22,88.0
+8. RSM Validation,M,19,76.0
+8. RSM Validation,N,11,44.0
+8. RSM Validation,O,15,60.0
+8. RSM Validation,P,14,56.0
+8. RSM Validation,Q,15,60.0
+8. RSM Validation,R,15,60.0
+8. RSM Validation,S,14,56.0
+8. RSM Validation,T,18,72.0
+8. RSM Validation,U,18,72.0
+8. RSM Validation,V,17,68.0
+8. RSM Validation,W,18,72.0
+8. RSM Validation,X,18,72.0
+8. RSM Validation,Y,17,68.0
+8. RSM Validation,Z,18,72.0
+8. RSM Validation,AA,18,72.0
+8. RSM Validation,AB,17,68.0
+8. RSM Validation,AC,18,72.0
+8. RSM Validation,AD,18,72.0
+9. Antifoam test,B,50,73.53
+9. Antifoam test,C,56,82.35
+9. Antifoam test,D,59,86.76
+9. Antifoam test,E,60,88.24
+9. Antifoam test,G,47,69.12
+9. Antifoam test,H,14,20.59
+9. Antifoam test,I,32,47.06
+9. Antifoam test,J,14,20.59
+9. Antifoam test,K,15,22.06
+9. Antifoam test,L,15,22.06
+9. Antifoam test,M,14,20.59
+9. Antifoam test,N,37,54.41
+9. Antifoam test,O,37,54.41
+9. Antifoam test,P,36,52.94
+9. Antifoam test,Q,37,54.41
+9. Antifoam test,R,37,54.41
+9. Antifoam test,S,36,52.94
+9. Antifoam test,T,37,54.41
+9. Antifoam test,U,37,54.41
+9. Antifoam test,V,36,52.94
+9. Antifoam test,W,37,54.41
+9. Antifoam test,X,37,54.41
+ 10. Bioreactor 5 L,B,18,40.0
+ 10. Bioreactor 5 L,C,23,51.11
+ 10. Bioreactor 5 L,D,30,66.67
+ 10. Bioreactor 5 L,E,35,77.78
+ 10. Bioreactor 5 L,F,43,95.56
+ 10. Bioreactor 5 L,J,20,44.44
+ 10. Bioreactor 5 L,K,37,82.22
+ 10. Bioreactor 5 L,L,21,46.67
+ 10. Bioreactor 5 L,M,24,53.33
+ 10. Bioreactor 5 L,N,31,68.89
+ 10. Bioreactor 5 L,O,29,64.44
+ 10. Bioreactor 5 L,P,25,55.56
+ 10. Bioreactor 5 L,Q,40,88.89
+ 10. Bioreactor 5 L,R,30,66.67
+ 10. Bioreactor 5 L,S,31,68.89
+ 10. Bioreactor 5 L,T,29,64.44
+ 10. Bioreactor 5 L,U,25,55.56
+ 10. Bioreactor 5 L,V,36,80.0
+ 10. Bioreactor 5 L,W,41,91.11
+ 10. Bioreactor 5 L,X,36,80.0
