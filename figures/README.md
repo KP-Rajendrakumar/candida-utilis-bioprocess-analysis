@@ -1,14 +1,3 @@
 # Figures
 
-This folder contains visualizations generated during the exploratory analysis of Candida utilis cultivation data.
-
-Planned visualizations include:
-
-- Biomass production
-- Protein production
-- Media comparison
-- Molasses and ammonium concentration effects
-- Response Surface Methodology (RSM) plots
-- Bioreactor performance
-
-Figures will be added after checking the experimental data and validating the analysis.
+Use this folder for reviewed, publication-ready figures only. Keep exploratory plots separate from final figures. Each figure should have a clear caption, variable names, units and a reference to its source table. Check permission before sharing.
