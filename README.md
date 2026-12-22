@@ -1,70 +1,49 @@
-# candida-utilis-bioprocess-analysis
-Project Overview
+# Candida utilis Bioprocess Analysis
 
-This project explores experimental cultivation data of Candida utilis, with an interest in understanding biomass and protein production under different cultivation conditions.
+## Project overview
 
-The initial stage focuses on exploratory data analysis, data cleaning, descriptive statistics, and visualization using Python.
+An ongoing undergraduate learning project exploring experimental cultivation data of *Candida utilis*, with an interest in biomass and protein production under different cultivation conditions.
 
-Research Objectives
+## Objectives
 
-Explore experimental cultivation data.
+- Inspect experimental data and assess data quality.
+- Explore relationships between substrate and nutrient concentrations and biomass production.
+- Investigate protein production trends.
+- Develop a reproducible Python analysis workflow.
+- Explore response surface methodology (RSM) where supported by the experimental design.
 
-Understand the relationship between substrate and nutrient concentrations and biomass production.
+## Repository structure
 
-Investigate protein production trends.
+- [data](data/README.md): Dataset documentation; raw data are not publicly distributed pending permission.
+- [notebooks](notebooks/): Python analysis notebook.
+- [figures](figures/README.md): Planned visualizations.
+- [results](results/README.md): Planned analysis outputs.
+- [reports](reports/README.md): Planned scientific summaries.
 
-Develop a reproducible data-analysis workflow.
+## Tools
 
-Explore opportunities for further response surface modelling and bioprocess optimization.
+Python, Google Colab, pandas, NumPy, Matplotlib and openpyxl. See [requirements.txt](requirements.txt) for the proposed environment.
 
-Dataset
+## Current status
 
-The project uses an experimental dataset containing multiple cultivation studies, including media testing, response surface methodology experiments, validation studies, and bioreactor cultivation.
+The repository structure and an initial automated workbook inspection notebook are in place. The notebook is a preliminary data-profiling tool, not a validated bioprocess optimization model. Experimental tables, units, calculations and plots require review against the original workbook.
 
-Tools and Technologies
+## Next steps
 
-Python
+1. Confirm data source, units, experimental design and redistribution permissions.
+2. Extract and validate individual experimental tables.
+3. Perform appropriate descriptive and statistical analyses.
+4. Compare RSM validation and bioreactor results only where measurements are comparable.
+5. Document limitations and review outputs before publication.
 
-Google Colab
+## Scientific scope
 
-Pandas
+This is an ongoing student learning project, not published research. No definitive biological conclusions or optimization claims are made at this stage.
 
-NumPy
+## Data and acknowledgement
 
-Matplotlib
+The original experimental dataset is not publicly distributed until permission is confirmed. Source attribution will be added after verification. Review notebook outputs and derived files for sensitive or restricted data before sharing.
 
-Seaborn
+## Author
 
-Current Progress
-
-Stage 1: Initial exploratory data analysis.
-
-Workbook inspection
-
-Data-quality assessment
-
-Descriptive statistics
-
-Initial visualizations
-
-Future Work
-
-RSM-based statistical modelling
-
-Biomass and protein response analysis
-
-Validation of experimental findings
-
-Comparison with bioreactor-scale results
-
-Scientific Scope
-
-This is an ongoing student learning project. The exploratory findings are not yet validated as definitive biological conclusions.
-
-Acknowledgement
-
-Original experimental dataset and its source will be credited here.
-
-Author
-
-Biotechnology undergraduate interested in industrial biotechnology, bioprocess development, and experimental data analysis.
+Biotechnology undergraduate interested in industrial biotechnology, bioprocess development and experimental data analysis.
