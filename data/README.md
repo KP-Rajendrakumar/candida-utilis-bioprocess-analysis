@@ -1,18 +1,10 @@
-# Experimental Data
+# Data
 
-This folder documents the experimental dataset used for the Candida utilis bioprocess analysis project.
+Keep original workbooks unchanged. Raw data are not publicly distributed until source and redistribution permission are confirmed.
 
-## Dataset Availability
+## Local-only layout
 
-The original experimental dataset is not publicly distributed until permission for redistribution has been confirmed.
+- `raw/`: original source files (do not commit without permission).
+- `processed/`: reviewed, table-specific working copies (do not publish without permission).
 
-## Experimental Sections
-
-- Media testing
-- EMS lethality
-- Amino acid inhibitors
-- Mutant testing
-- Response Surface Methodology (RSM)
-- RSM validation
-- Antifoam testing
-- 5 L bioreactor experiment
+Record source, units, sheet names and any transformations before using data in analysis. Do not overwrite originals.
