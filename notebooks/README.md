@@ -1,5 +1,5 @@
 # Notebooks
 
-This folder contains Jupyter notebooks used for exploratory data analysis and scientific investigation of *Candida utilis* cultivation data.
+- `candida_utilis_analysis.ipynb`: preliminary automated workbook profiling. Not yet a validated scientific analysis.
 
-The notebooks are developed using Python and Google Colab.
+Keep future notebooks focused on one stage of the workflow. Document inputs, assumptions and outputs. Do not commit private data or embedded outputs without permission.
