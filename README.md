@@ -4,7 +4,7 @@ This project explores how different cultivation conditions affect biomass and pr
 
 The analysis covers ten worksheets, including media tests, mutant screening, response surface experiments and a 5 L bioreactor study. The original measurements are kept unchanged.
 
-[Open in Google Colab](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) · [Results workbook](results/cleaned_tables/analysis_results.xlsx) · [Analysis guide](analysis_guide.md) · [Original dataset](https://doi.org/10.5281/zenodo.19854128)
+[Open in Google Colab](https://colab.research.google.com/github/KP-Rajendrakumar/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) · [Results workbook](results/cleaned_tables/analysis_results.xlsx) · [Analysis guide](analysis_guide.md) · [Original dataset](https://doi.org/10.5281/zenodo.19854128)
 
 ## What the project covers
 
@@ -85,7 +85,7 @@ flowchart TD
 ## Run the analysis
 
 1. Download the [original Excel workbook](data/raw/candida_utilis_dataset.xlsx).
-2. [Open the notebook in Colab](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) and connect to a Python runtime.
+2. [Open the notebook in Colab](https://colab.research.google.com/github/KP-Rajendrakumar/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) and connect to a Python runtime.
 3. Run the code cell and upload the workbook when prompted.
 4. Download the results ZIP and read the included report.
 
@@ -118,4 +118,4 @@ The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/b
 
 **Rajendrakumar** — Biotechnology undergraduate interested in industrial biotechnology, bioprocess development and scientific data analysis.
 
-[GitHub profile](https://github.com/Rajendrakumar10-max)
+[GitHub profile](https://github.com/KP-Rajendrakumar)
