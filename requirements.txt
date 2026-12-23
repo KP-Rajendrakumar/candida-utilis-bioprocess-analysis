@@ -1,4 +1,4 @@
-# V3.0 packages recorded in results/summary/manifest.json
+# Package versions from the original analysis manifest
 numpy==2.4.6
 pandas==2.2.3
 openpyxl==3.1.5

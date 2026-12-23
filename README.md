@@ -1,43 +1,39 @@
 # Candida utilis Bioprocess Analysis
 
-**Scientific data analysis · Biotechnology · Python · Response surface modeling**
+This project explores how different cultivation conditions affect biomass and protein production in *Candida utilis*. I chose a published experimental dataset from Riga Technical University to learn how Python can help organize, analyze and interpret biotechnology research data.
 
-An undergraduate biotechnology portfolio project that uses Python to explore experimental *Candida utilis* cultivation data from flask studies and a 5 L bioreactor. The V3.0 workflow transforms a ten-sheet Excel workbook into structured data tables, descriptive statistics, exploratory models, figures and a transparent calculation audit — while keeping the original measurements unchanged.
+The analysis covers ten worksheets, including media tests, mutant screening, response surface experiments and a 5 L bioreactor study. The original measurements are kept unchanged.
 
-[**Run the notebook in Google Colab**](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) · [Analysis guide](ANALYSIS_V3.md) · [Scientific report](reports/analysis_report.txt) · [Results workbook](results/cleaned_tables/corrected_scientific_analysis.xlsx) · [Reproducibility report](reports/reproducibility_check_v3.md) · [Source dataset](https://doi.org/10.5281/zenodo.19854128)
+[Open in Google Colab](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) · [Results workbook](results/cleaned_tables/analysis_results.xlsx) · [Analysis guide](analysis_guide.md) · [Original dataset](https://doi.org/10.5281/zenodo.19854128)
 
-## Project objectives
+## What the project covers
 
-- Explore biomass production, protein measurements and cultivation conditions across experiments.
-- Extract and organize experimental measurements into table-specific, machine-readable datasets.
-- Analyze growth trends, observed endpoints and exploratory response surface methodology (RSM) models.
-- Document calculation discrepancies, data-quality flags and scientific assumptions instead of silently modifying source values.
+- Biomass growth and protein measurements in shake-flask experiments.
+- Media composition, mutant screening and amino acid inhibitor experiments.
+- Exploratory response surface models (RSM), antifoam testing and bioreactor measurements.
+- Calculation checks and data-quality issues that need further review.
 
-## Analysis at a glance
-
-| Scope | V3.0 output |
+| Analysis outputs | Count |
 | --- | ---: |
 | Experimental worksheets | 10 |
-| Populated source cells inventoried | 9,818 |
-| Flask biomass records (including expected missing observations) | 1,002 |
+| Populated cells inventoried | 9,818 |
+| Flask biomass records, including missing observations | 1,002 |
 | Flask group/day summaries | 334 |
-| Structured CSV tables | 32 |
-| Scientific figures | 21 |
+| CSV tables | 32 |
+| Figures | 21 |
 | Exploratory full quadratic RSM models | 8 |
 
-The workbook covers two media tests, EMS lethality, amino acid inhibitor effects, mutant testing, two RSM experiments, RSM validation, antifoam testing and 5 L bioreactor cultivation.
+## Example figures
 
-## Selected visualizations
-
-| Flask biomass time course — Media test 1 | Biomass measurements — 5 L bioreactor |
+| Biomass growth in media test 1 | Measurements during 5 L bioreactor cultivation |
 | :---: | :---: |
-| ![Media test 1 biomass time course](figures/S01_biomass_timecourse.png) | ![Bioreactor measurements over time](figures/S10_bioreactor.png) |
+| ![Media test 1 biomass](figures/media_test_1_biomass.png) | ![Bioreactor cultivation](figures/bioreactor_cultivation.png) |
 
-[Explore all 21 figures](figures/). Figures represent recorded measurements and descriptive summaries, not independent evidence of statistical significance.
+[See all figures](figures/).
 
-## Selected observed results
+## Selected findings
 
-| Experiment | Treatment / run | Observed mean biomass (g/L) | Observation time |
+| Experiment | Treatment or run | Mean biomass (g/L) | Time |
 | --- | --- | ---: | --- |
 | Media test 1 | Control | 35.10 | Day 7 |
 | Media test 2 | Medium 12 | 17.40 | Day 7 |
@@ -46,108 +42,80 @@ The workbook covers two media tests, EMS lethality, amino acid inhibitor effects
 | RSM experiment 2 | Runs 3 and 5 (tie) | 23.40 | Day 6 |
 | 5 L bioreactor | GA39 | 23.87 | Hour 25 |
 
-The flask values are the highest observed final-day means within their respective experiments. The reactor value is the maximum observed mean at a measured time point in one reactor run. Each listed mean uses three recorded measurements; independent biological replication is not established. These observations do not establish superiority, optimal cultivation conditions or significant differences.
+These flask values are the highest observed final-day means in their respective experiments. The bioreactor value is the highest measured mean in one reactor run. Each mean uses three recorded measurements, but biological independence is not established. These observations are descriptive, not proof of an optimum or a statistically significant difference. [Full findings table](results/summary/key_findings.csv).
 
-Source: [key findings table](results/summary/key_findings.csv).
+## Checking the data
 
-## Data quality and scientific rigor
-
-V3.0 reports **1,698 calculation checks**:
-
-| Audit outcome | Count |
+| Calculation check | Count |
 | --- | ---: |
 | Matched | 1,629 |
-| Discrepancies requiring review | 59 |
-| Compatible with possible rounding (unconfirmed) | 8 |
+| Discrepancies to review | 59 |
+| Possible rounding differences (unconfirmed) | 8 |
 | Not checkable | 2 |
+| **Total** | **1,698** |
 
-A further 103 quality flags were recorded. No original workbook cells were changed, no missing measurements were automatically imputed, and no outliers were deleted. Recorded and recalculated values are retained separately.
+There are also 103 quality flags. Missing observations were not automatically filled, and outliers were not removed. The recorded and recalculated values are kept separately so they can be compared with the original worksheet. [Calculation checks](results/summary/calculation_checks.csv) · [Quality flags](results/summary/quality_flags.csv).
 
-[Calculation checks](results/summary/calculation_checks.csv) · [Quality flags](results/summary/quality_flags.csv) · [Analysis coverage](results/summary/analysis_coverage.csv)
-
-## Analysis workflow
+## How the analysis works
 
 ```mermaid
 flowchart TD
-    A[Original Excel workbook] --> B[Workbook layout and source-cell audit]
-    B --> C[Table-specific extraction and validation]
-    C --> D[Descriptive statistics and exploratory RSM]
-    C --> E[Calculation checks and quality flags]
-    D --> F[Figures and structured results]
-    E --> G[Audit report and manifest]
-    F --> H[Downloadable analysis archive]
+    A[Original Excel workbook] --> B[Check workbook layout and extract data]
+    B --> C[Organize measurements]
+    C --> D[Calculate summaries and exploratory RSM fits]
+    C --> E[Check recorded calculations]
+    D --> F[Tables and figures]
+    E --> G[Data quality report]
+    F --> H[Results archive]
     G --> H
 ```
 
-## Repository structure
+## Project files
 
-| Directory / file | Contents |
+| Folder or file | What it contains |
 | --- | --- |
-| [data/raw/](data/raw/) | Original, unchanged Excel workbook |
-| [notebooks/](notebooks/) | V3.0 Google Colab notebook and run instructions |
-| [results/cleaned_tables/](results/cleaned_tables/) | Structured data exports and consolidated analysis workbook |
-| [results/individual_worksheets/](results/individual_worksheets/) | Experiment-specific tables |
-| [results/summary/](results/summary/) | Findings, model diagnostics, validation tables and manifest |
-| [figures/](figures/) | Scientific visualizations |
-| [reports/](reports/) | Scientific audit report |
-| [requirements.txt](requirements.txt) | Python dependencies |
-| [ANALYSIS_V3.md](ANALYSIS_V3.md) | Detailed output navigation and file inventory |
+| [data/](data/) | Original workbook, citation and license |
+| [notebooks/](notebooks/) | Python notebook and instructions |
+| [results/](results/) | Excel workbook, CSV tables and summaries |
+| [figures/](figures/) | Growth curves, protein plots and model diagnostics |
+| [reports/](reports/) | Data quality and reproducibility reports |
+| [requirements.txt](requirements.txt) | Python packages |
+| [analysis_guide.md](analysis_guide.md) | Guide to the results and original output filenames |
 
-## Getting started
+## Run the analysis
 
-1. Download the [original source workbook](data/raw/Candida_utilis_raw_dataset.xlsx).
-2. [Open the V3.0 notebook in Google Colab](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb).
-3. Connect to a Python runtime and run the code cell.
-4. Upload the original XLSX workbook when prompted (not the previous results ZIP).
-5. Download the generated ZIP and review the report, manifest and quality checks.
+1. Download the [original Excel workbook](data/raw/candida_utilis_dataset.xlsx).
+2. [Open the notebook in Colab](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) and connect to a Python runtime.
+3. Run the code cell and upload the workbook when prompted.
+4. Download the results ZIP and read the included report.
 
-The notebook is designed for this specific ten-sheet workbook. It is not a general-purpose Excel parser. Refer to the [execution guide](notebooks/RUN_V3.md) and [software version manifest](results/summary/manifest.json) for details.
+The notebook expects this specific workbook layout, not an arbitrary Excel file. See the [run instructions](notebooks/run_analysis.md). It uses Python, pandas, NumPy, openpyxl and Matplotlib.
 
-**Technology stack:** Python · Google Colab · pandas · NumPy · openpyxl · Matplotlib
+## Reproducibility
 
-## Computational reproducibility
+A local rerun on 23 December 2026 reproduced the published results:
 
-**Passed — 23 December 2026.** The published notebook's Python source was executed using its local command-line entry point with the verified original workbook.
+- All 32 CSV tables and 32 Excel worksheets matched within the stated numeric tolerance.
+- All 21 figures had identical decoded pixels.
+- The calculation report was byte-identical.
+- No unmatched cells were found among 132,763 compared CSV cells.
 
-| Verification | Result |
-| --- | --- |
-| CSV tables | 32/32 matched within numeric tolerance (26 byte-identical) |
-| Excel worksheets | 32/32 matched within numeric tolerance |
-| Figures | 21/21 had identical decoded pixels |
-| Calculation audit report | Byte-identical |
-| Unmatched CSV cells | 0 of 132,763 compared |
+Six RSM tables had tiny floating-point differences. The rerun used different Python and NumPy versions. See the [test report](reports/reproducibility_check.md) for the environment and tolerance. The interactive Colab workflow was not separately tested.
 
-Small floating-point differences in six RSM tables were within the declared absolute and relative tolerances (1e-8). The rerun used Python 3.12.16 and NumPy 2.3.5, rather than the original runtime versions. This test reproduced the published results locally; it did not separately test the interactive Colab upload/download workflow.
+## What the results do not establish
 
-[Read the full reproducibility test report](reports/reproducibility_check_v3.md).
+The project is a descriptive reanalysis, not a new laboratory experiment. The 59 discrepancies need review against the source records, and possible rounding remains unconfirmed. The RSM fits do not establish a causal effect or an externally validated optimum. Some source statistical printouts were not independently refitted. Reproducing the analysis does not validate the laboratory measurements themselves.
 
-## Limitations and current status
+## Data source and credit
 
-- The analysis is descriptive and exploratory, not an independently certified laboratory validation.
-- Unresolved discrepancies require review against source records. Possible rounding is not confirmed.
-- RSM fits and internal holdouts do not establish externally validated predictions, causality or an optimum. Replicate independence must be assessed before inferential statistics.
-- Some source statistical printouts and derived tables were not independently refitted.
-- The local computational reproduction passed. It does not independently validate the original experimental observations, resolve the 59 discrepancies, or prove that the exploratory models are scientifically valid.
+The experiments were conducted by researchers at Riga Technical University. Their data were published on Zenodo. This project uses their data for an independent student analysis.
 
-The [full scientific audit report](reports/analysis_report.txt) documents these limitations and assumptions in detail.
+Palcevska, J., Raita, S., Kusnere, Z., & Geiba, Z. (2026). *Experimental dataset on mutant generation, amino acid inhibitor-based screening, and process optimization for enhanced protein and essential amino acid production in Candida utilis* (Version v3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19854128
 
-## Data provenance and attribution
+The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The raw file was renamed but its contents are unchanged; its MD5 checksum matches the Zenodo record. The tables, figures and reports are derived analyses, not the original researchers' interpretations or an endorsement by them. More details: [data source](data/README.md) and [dataset license](data/LICENSE.md). A separate license for the Python code has not been selected.
 
-This is an independent reanalysis of a publicly available research dataset created at Riga Technical University. The original researchers performed the experiments; this portfolio project extracts, audits, analyzes and visualizes their published data.
+## About me
 
-**Dataset citation:** Palcevska, J., Raita, S., Kusnere, Z., & Geiba, Z. (2026). *Experimental dataset on mutant generation, amino acid inhibitor-based screening, and process optimization for enhanced protein and essential amino acid production in Candida utilis* (Version v3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19854128
-
-- **Source:** [Zenodo record, Version v3, 28 April 2026](https://zenodo.org/records/19854128).
-- **Dataset license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-- **Integrity:** the original workbook is byte-preserved under a local filename. Its MD5 checksum matches the checksum shown on the Zenodo record (`68009b617fe1a4c0acf524371e9227bb`).
-- **Changes:** the workbook was renamed, but its contents were not changed. The project adds structured exports, recalculations, statistical summaries, exploratory models, figures and audit reports. The derived outputs are not the original authors' analysis, and their endorsement is not implied.
-
-See [data provenance and citation](data/README.md), [dataset license notice](data/LICENSE.md) and the [analysis manifest](results/summary/manifest.json). The upstream dataset license is retained for source material and is separate from any future license for the project's Python code. No separate code license has been selected.
-
-## Author
-
-**Rajendrakumar** · Biotechnology undergraduate
-
-Interests: industrial biotechnology, bioprocess development, scientific data analysis and computational approaches to experimental research.
+**Rajendrakumar** — Biotechnology undergraduate interested in industrial biotechnology, bioprocess development and scientific data analysis.
 
 [GitHub profile](https://github.com/Rajendrakumar10-max)

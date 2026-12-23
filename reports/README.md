@@ -1,6 +1,5 @@
 # Reports
 
-- [Preliminary validation audit](preliminary_validation_audit.md) — limitations of automated analysis.
-- [Source data check](source_data_check.md) — limited comparison with the original workbook and descriptive biomass means.
+Start with the [analysis report](analysis_report.txt) to understand how the recorded calculations were checked and where the data need further review. The [reproducibility check](reproducibility_check.md) explains the local rerun and what matched the original results.
 
-Validation is ongoing. These notes are not a final scientific report.
+The generated analysis report is kept unchanged for comparison with the notebook output. These reports describe the data analysis and its limits; they do not independently validate the original experiments.
