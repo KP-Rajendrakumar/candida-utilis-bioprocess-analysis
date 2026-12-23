@@ -1,6 +1,6 @@
 # Run the analysis
 
-[Open in Google Colab](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb)
+[Open in Google Colab](https://colab.research.google.com/github/KP-Rajendrakumar/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb)
 
 1. Download the [original Excel workbook](../data/raw/candida_utilis_dataset.xlsx).
 2. Open the notebook in Colab and connect to a runtime.
