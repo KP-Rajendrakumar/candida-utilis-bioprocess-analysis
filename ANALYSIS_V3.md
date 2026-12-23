@@ -32,7 +32,9 @@ Review [calculation checks](results/summary/calculation_checks.csv), [quality fl
 
 ## Reproduction and attribution
 
-The manifest records the software versions used. The executable V3.0 notebook was not part of the supplied output archive and must be added and tested before claiming end-to-end reproducibility. Consult [data provenance](data/README.md); confirm the dataset's original source and redistribution permission before further sharing. Existing introductory README files were preserved unchanged and may refer to preliminary outputs.
+The manifest records the software versions used. The [V3.0 notebook](notebooks/candida_utilis_bioprocess_analysis.ipynb) has been uploaded and a local computational reproduction passed on 23 December 2026: 32 CSV tables and 32 Excel worksheets matched within the stated tolerance, and all 21 figures had identical decoded pixels. See the [full reproduction report](reports/reproducibility_check_v3.md) for the test scope and limitations. The interactive Colab workflow was not independently tested.
+
+The source workbook is verified against [Zenodo v3](https://doi.org/10.5281/zenodo.19854128), published by Palcevska, Raita, Kusnere and Geiba (2026) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data provenance and attribution](data/README.md) and [dataset license notice](data/LICENSE.md). The source workbook is unchanged apart from its local filename; the tables and figures are derived analysis outputs.
 
 ## File inventory
 

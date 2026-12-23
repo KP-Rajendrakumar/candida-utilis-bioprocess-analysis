@@ -4,7 +4,7 @@
 
 An undergraduate biotechnology portfolio project that uses Python to explore experimental *Candida utilis* cultivation data from flask studies and a 5 L bioreactor. The V3.0 workflow transforms a ten-sheet Excel workbook into structured data tables, descriptive statistics, exploratory models, figures and a transparent calculation audit — while keeping the original measurements unchanged.
 
-[**Run the notebook in Google Colab**](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) · [Analysis guide](ANALYSIS_V3.md) · [Scientific report](reports/analysis_report.txt) · [Results workbook](results/cleaned_tables/corrected_scientific_analysis.xlsx)
+[**Run the notebook in Google Colab**](https://colab.research.google.com/github/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/main/notebooks/candida_utilis_bioprocess_analysis.ipynb) · [Analysis guide](ANALYSIS_V3.md) · [Scientific report](reports/analysis_report.txt) · [Results workbook](results/cleaned_tables/corrected_scientific_analysis.xlsx) · [Reproducibility report](reports/reproducibility_check_v3.md) · [Source dataset](https://doi.org/10.5281/zenodo.19854128)
 
 ## Project objectives
 
@@ -105,19 +105,44 @@ The notebook is designed for this specific ten-sheet workbook. It is not a gener
 
 **Technology stack:** Python · Google Colab · pandas · NumPy · openpyxl · Matplotlib
 
+## Computational reproducibility
+
+**Passed — 23 December 2026.** The published notebook's Python source was executed using its local command-line entry point with the verified original workbook.
+
+| Verification | Result |
+| --- | --- |
+| CSV tables | 32/32 matched within numeric tolerance (26 byte-identical) |
+| Excel worksheets | 32/32 matched within numeric tolerance |
+| Figures | 21/21 had identical decoded pixels |
+| Calculation audit report | Byte-identical |
+| Unmatched CSV cells | 0 of 132,763 compared |
+
+Small floating-point differences in six RSM tables were within the declared absolute and relative tolerances (1e-8). The rerun used Python 3.12.16 and NumPy 2.3.5, rather than the original runtime versions. This test reproduced the published results locally; it did not separately test the interactive Colab upload/download workflow.
+
+[Read the full reproducibility test report](reports/reproducibility_check_v3.md).
+
 ## Limitations and current status
 
 - The analysis is descriptive and exploratory, not an independently certified laboratory validation.
 - Unresolved discrepancies require review against source records. Possible rounding is not confirmed.
 - RSM fits and internal holdouts do not establish externally validated predictions, causality or an optimum. Replicate independence must be assessed before inferential statistics.
 - Some source statistical printouts and derived tables were not independently refitted.
-- The notebook's Python syntax and repository file integrity were checked; a fresh end-to-end reproduction in a controlled environment is still pending.
+- The local computational reproduction passed. It does not independently validate the original experimental observations, resolve the 59 discrepancies, or prove that the exploratory models are scientifically valid.
 
 The [full scientific audit report](reports/analysis_report.txt) documents these limitations and assumptions in detail.
 
 ## Data provenance and attribution
 
-The original workbook is preserved unchanged. Its source-file SHA-256 digest and software versions are recorded in the [V3.0 manifest](results/summary/manifest.json). See [data documentation](data/README.md). The original dataset citation and redistribution permission still require confirmation; do not assume that public availability grants reuse rights. No code or data license has been selected.
+This is an independent reanalysis of a publicly available research dataset created at Riga Technical University. The original researchers performed the experiments; this portfolio project extracts, audits, analyzes and visualizes their published data.
+
+**Dataset citation:** Palcevska, J., Raita, S., Kusnere, Z., & Geiba, Z. (2026). *Experimental dataset on mutant generation, amino acid inhibitor-based screening, and process optimization for enhanced protein and essential amino acid production in Candida utilis* (Version v3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19854128
+
+- **Source:** [Zenodo record, Version v3, 28 April 2026](https://zenodo.org/records/19854128).
+- **Dataset license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Integrity:** the original workbook is byte-preserved under a local filename. Its MD5 checksum matches the checksum shown on the Zenodo record (`68009b617fe1a4c0acf524371e9227bb`).
+- **Changes:** the workbook was renamed, but its contents were not changed. The project adds structured exports, recalculations, statistical summaries, exploratory models, figures and audit reports. The derived outputs are not the original authors' analysis, and their endorsement is not implied.
+
+See [data provenance and citation](data/README.md), [dataset license notice](data/LICENSE.md) and the [analysis manifest](results/summary/manifest.json). The upstream dataset license is retained for source material and is separate from any future license for the project's Python code. No separate code license has been selected.
 
 ## Author
 
