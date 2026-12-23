@@ -1,0 +1,6 @@
+# V3.0 packages recorded in results/summary/manifest.json
+numpy==2.4.6
+pandas==2.2.3
+openpyxl==3.1.5
+# Matplotlib is used by the notebook, but its version was not recorded.
+matplotlib
