@@ -1,0 +1,30 @@
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter and local virtual environments
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary analysis artifacts (published tables, figures and reports remain tracked)
+*.tmp
+*.log
+~$*.xlsx
+corrected_scientific_analysis_*/
+corrected_scientific_analysis_*.zip
