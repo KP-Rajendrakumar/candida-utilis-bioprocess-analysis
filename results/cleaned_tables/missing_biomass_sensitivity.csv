@@ -1,0 +1,2 @@
+﻿sheet,group_id,treatment,day,replicate,missing_cell,weight_cells,derived_candidate_g_L,recorded_n,recorded_mean_g_L,recorded_SD_g_L,scenario_n,scenario_mean_g_L,scenario_SD_g_L,note
+5.  Mutant test,1,GA 8 | medium 1,6,2,V34,T34:U34,15.199999999999992,2,27.849999999999984,7.424621202458795,3,23.633333333333315,8.994628026401847,"Candidate only; verify dry weights, volume and experimental validity. Primary analyses unchanged."

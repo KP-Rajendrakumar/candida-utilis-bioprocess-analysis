@@ -1,0 +1,51 @@
+CORRECTED SCIENTIFIC DATA ANALYSIS
+Version: 3.0
+Source: Dataset_Experimental_results_flask_bioreactor_cultivation_mutant_yeast_strain_C_utilis 1 (3).xlsx
+Source SHA-256: 0db1575b017cb2eef8a0091bf0c23cde5aba8681a3c774ce835b99268a420f2e
+Recognized worksheets: 10
+All populated source cells inventoried: 9818
+Flask biomass records (including expected missing observations): 1002
+Flask group/day summaries: 334
+Calculation checks: 1698
+Matched: 1629
+Discrepancies requiring review: 59
+Compatible with possible rounding (not confirmed): 8
+Not checkable: 2
+Quality flags: 103
+RSM full quadratic models: 8
+Bioreactor measured time points: 6
+Figures: 21
+
+READ FIRST
+- No original cell was changed, no missing value was filled, no outlier deleted.
+- Results are an audit and descriptive reanalysis, not certification that laboratory data are correct.
+- Review tables/calculation_checks.csv, tables/quality_flags.csv and tables/quality_flag_summary.csv.
+- Possible rounding differences are distinct from unresolved discrepancies; do not infer
+  that a discrepancy proves a source error or that rounding has been confirmed.
+- Derived missing-biomass candidates appear only in missing_biomass_sensitivity.csv;
+  the primary observed series and fitted models continue to use recorded values only.
+- Key observed findings appear in tables/key_findings.csv; no significance is implied.
+- RSM diagnostics and internal run/setting holdouts are reported separately, with
+  rank-deficient folds marked. RMSE is not supplied if any fold cannot be scored.
+  training_RMSE uses n; residual_standard_error uses n-6. The legacy residual_RMSE
+  field is retained as an alias for residual_standard_error, not training_RMSE.
+- RSM_validation_refits.csv compares the refitted RSM2 models with the validation
+  medium; no protein observation is fabricated.
+- Dry-weight conversion follows the workbook's arithmetic convention (1000 multiplier).
+  Protein g/L uses matching biomass × percent / 100 only if that assay basis is correct.
+- Recalculated and recorded values remain separate.
+- SD is sample SD (n-1); n is actual nonmissing measurements, not inferred biological replication.
+- No automatic t-tests, ANOVA or p-values; repeated measurements and technical replicates
+  must not be treated as independent. RSM models are exploratory at run level, no
+  automatic significance, joint desirability optimization or claims of causal effects.
+- RSM recalculated models use complete triplicates; incomplete runs are excluded
+  from models but preserved in descriptive outputs. Reported-summary models are
+  provided for comparison, not endorsement of those reported inputs.
+- Protein prediction in RSM validation cannot be evaluated without measured protein.
+- Some source worksheets contain pre-existing statistical printouts, chart objects,
+  notes, and derived tables. These are preserved in the original workbook and raw cell
+  inventory, but not all are independently re-fit or interpreted. See analysis_coverage.
+- Figures show recorded measurements/descriptive summaries, not independent evidence.
+- Workbook-specific layout checks reject unrecognized sheets or header/ID shifts.
+- Exported formula-like text is apostrophe-escaped for safe spreadsheet viewing.
+  Exact formula strings and formatting are available in the unchanged original workbook.

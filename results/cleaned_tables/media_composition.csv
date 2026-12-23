@@ -1,0 +1,89 @@
+﻿sheet,group_id,ingredient_or_factor,value,source
+ 1. Media test Nr1,1,glycerin,70.0,C7
+ 1. Media test Nr1,2,glycerin,,D7
+ 1. Media test Nr1,3,glycerin,,E7
+ 1. Media test Nr1,4,glycerin,70.0,F7
+ 1. Media test Nr1,1,glucose,,C8
+ 1. Media test Nr1,2,glucose,70.0,D8
+ 1. Media test Nr1,3,glucose,,E8
+ 1. Media test Nr1,4,glucose,,F8
+ 1. Media test Nr1,1,molasses,,C9
+ 1. Media test Nr1,2,molasses,,D9
+ 1. Media test Nr1,3,molasses,112.0,E9
+ 1. Media test Nr1,4,molasses,,F9
+ 1. Media test Nr1,1,yeast extract,10.0,C10
+ 1. Media test Nr1,2,yeast extract,,D10
+ 1. Media test Nr1,3,yeast extract,,E10
+ 1. Media test Nr1,4,yeast extract,,F10
+ 1. Media test Nr1,1,peptone,32.0,C11
+ 1. Media test Nr1,2,peptone,,D11
+ 1. Media test Nr1,3,peptone,,E11
+ 1. Media test Nr1,4,peptone,,F11
+ 1. Media test Nr1,1,YNB,1.7,C12
+ 1. Media test Nr1,2,YNB,1.7,D12
+ 1. Media test Nr1,3,YNB,1.7,E12
+ 1. Media test Nr1,4,YNB,1.7,F12
+ 1. Media test Nr1,1,(NH4)2SO4,,C13
+ 1. Media test Nr1,2,(NH4)2SO4,7.0,D13
+ 1. Media test Nr1,3,(NH4)2SO4,10.0,E13
+ 1. Media test Nr1,4,(NH4)2SO4,10.0,F13
+ 2. Media test Nr2,1,molasses,80.0,C7
+ 2. Media test Nr2,2,molasses,80.0,D7
+ 2. Media test Nr2,3,molasses,80.0,E7
+ 2. Media test Nr2,4,molasses,90.0,F7
+ 2. Media test Nr2,5,molasses,90.0,G7
+ 2. Media test Nr2,6,molasses,90.0,H7
+ 2. Media test Nr2,7,molasses,100.0,I7
+ 2. Media test Nr2,8,molasses,100.0,J7
+ 2. Media test Nr2,9,molasses,100.0,K7
+ 2. Media test Nr2,10,molasses,112.0,L7
+ 2. Media test Nr2,11,molasses,112.0,M7
+ 2. Media test Nr2,12,molasses,112.0,N7
+ 2. Media test Nr2,1,(NH4)2SO4,14.48,C8
+ 2. Media test Nr2,2,(NH4)2SO4,9.65,D8
+ 2. Media test Nr2,3,(NH4)2SO4,7.24,E8
+ 2. Media test Nr2,4,(NH4)2SO4,16.29,F8
+ 2. Media test Nr2,5,(NH4)2SO4,10.86,G8
+ 2. Media test Nr2,6,(NH4)2SO4,8.14,H8
+ 2. Media test Nr2,7,(NH4)2SO4,18.1,I8
+ 2. Media test Nr2,8,(NH4)2SO4,12.06,J8
+ 2. Media test Nr2,9,(NH4)2SO4,9.05,K8
+ 2. Media test Nr2,10,(NH4)2SO4,20.27,L8
+ 2. Media test Nr2,11,(NH4)2SO4,13.51,M8
+ 2. Media test Nr2,12,(NH4)2SO4,10.13,N8
+ 2. Media test Nr2,1,YNB,1.7,C9
+ 2. Media test Nr2,2,YNB,1.7,D9
+ 2. Media test Nr2,3,YNB,1.7,E9
+ 2. Media test Nr2,4,YNB,1.7,F9
+ 2. Media test Nr2,5,YNB,1.7,G9
+ 2. Media test Nr2,6,YNB,1.7,H9
+ 2. Media test Nr2,7,YNB,1.7,I9
+ 2. Media test Nr2,8,YNB,1.7,J9
+ 2. Media test Nr2,9,YNB,1.7,K9
+ 2. Media test Nr2,10,YNB,1.7,L9
+ 2. Media test Nr2,11,YNB,1.7,M9
+ 2. Media test Nr2,12,YNB,1.7,N9
+ 2. Media test Nr2,1,C/N,10.0,C10
+ 2. Media test Nr2,2,C/N,15.0,D10
+ 2. Media test Nr2,3,C/N,20.0,E10
+ 2. Media test Nr2,4,C/N,10.0,F10
+ 2. Media test Nr2,5,C/N,15.0,G10
+ 2. Media test Nr2,6,C/N,20.0,H10
+ 2. Media test Nr2,7,C/N,10.0,I10
+ 2. Media test Nr2,8,C/N,15.0,J10
+ 2. Media test Nr2,9,C/N,20.0,K10
+ 2. Media test Nr2,10,C/N,10.0,L10
+ 2. Media test Nr2,11,C/N,15.0,M10
+ 2. Media test Nr2,12,C/N,20.0,N10
+ 2. Media test Nr2,1, pH,5.0,C11
+ 2. Media test Nr2,2, pH,5.0,D11
+ 2. Media test Nr2,3, pH,5.0,E11
+ 2. Media test Nr2,4, pH,5.0,F11
+ 2. Media test Nr2,5, pH,5.0,G11
+ 2. Media test Nr2,6, pH,5.0,H11
+ 2. Media test Nr2,7, pH,5.0,I11
+ 2. Media test Nr2,8, pH,5.0,J11
+ 2. Media test Nr2,9, pH,5.0,K11
+ 2. Media test Nr2,10, pH,5.0,L11
+ 2. Media test Nr2,11, pH,5.0,M11
+ 2. Media test Nr2,12, pH,5.0,N11

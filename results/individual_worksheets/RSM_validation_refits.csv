@@ -1,0 +1,5 @@
+﻿response,molasses_g_L,ammonium_g_L,refit_prediction_g_L,observed_mutant_day6_g_L,observed_minus_refit_g_L,in_factor_bounds,note
+reported_summary_biomass_g_L,121.033,11.203,22.18225011297511,18.500000000000032,-3.6822501129750798,True,Assumes validation treatment and endpoint match RSM2. Protein has no measured validation response.
+reported_summary_protein_g_L,121.033,11.203,9.030077573043675,,,True,Assumes validation treatment and endpoint match RSM2. Protein has no measured validation response.
+recalculated_biomass_g_L,121.033,11.203,22.137626810216954,18.500000000000032,-3.637626810216922,True,Assumes validation treatment and endpoint match RSM2. Protein has no measured validation response.
+recalculated_paired_protein_g_L,121.033,11.203,8.701799467767112,,,True,Assumes validation treatment and endpoint match RSM2. Protein has no measured validation response.

@@ -1,0 +1,20 @@
+﻿sheet,section,scope
+ 1. Media test Nr1,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+ 2. Media test Nr2,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+5.  Mutant test,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+ 6.  RSM Nr1,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+ 7.  RSM Nr2,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+8. RSM Validation,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+9. Antifoam test,Flask biomass,"Individual triplicates, all listed days, calculated means/SD, source summary comparisons"
+ 6.  RSM Nr1,RSM protein,Matched assay ID and day with biomass; group mean product and paired product kept separate
+ 7.  RSM Nr2,RSM protein,Matched assay ID and day with biomass; group mean product and paired product kept separate
+ 1. Media test Nr1,Protein,Recorded group percentages and yields matched to independently summarized biomass
+ 2. Media test Nr2,Protein,Recorded group percentages and yields matched to independently summarized biomass
+5.  Mutant test,Protein,Recorded group percentages and yields matched to independently summarized biomass
+3. Lethality rate on EMS,EMS,CFU counts and arithmetic; separately retained reported concentration/mortality series
+4. Effect of AA inhibitors,Inhibitor experiments,OD by concentration and recorded time; GA cell concentration and OD
+5.  Mutant test,Amino acids,Labeled source composition profiles; no duplicate value treated as independent
+ 10. Bioreactor 5 L,Bioreactor,"Measured hours, biomass and duplicate protein assay; unmeasured placeholders excluded. Raw chart objects retained in original file."
+ 6.  RSM Nr1,RSM,13 run design; full quadratic fits with recorded vs independently recalculated endpoints
+ 7.  RSM Nr2,RSM,13 run design; full quadratic fits with recorded vs independently recalculated endpoints
+8. RSM Validation,RSM validation,Day 6 is matching RSM Nr2 endpoint; protein prediction not inferred.

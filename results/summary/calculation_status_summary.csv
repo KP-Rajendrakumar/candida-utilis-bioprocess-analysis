@@ -1,0 +1,26 @@
+﻿check,status,count
+Biomass from dry weights,MATCH,1001
+Biomass from dry weights,NOT_CHECKABLE,1
+CFU sample SD (verify SD units),MATCH,5
+Flask biomass mean,DISCREPANCY,31
+Flask biomass mean,MATCH,303
+Flask biomass sample SD,DISCREPANCY,11
+Flask biomass sample SD,MATCH,139
+Mean CFU,MATCH,6
+Mortality from control CFU,MATCH,5
+Protein g/L = matching biomass × protein % / 100,DISCREPANCY,5
+Protein g/L = matching biomass × protein % / 100,MATCH,92
+Protein percent replicate mean,DISCREPANCY,3
+Protein percent replicate mean,MATCH,15
+Protein percent replicate mean,ROUNDING_COMPATIBLE,8
+RSM recorded design biomass vs summary,DISCREPANCY,1
+RSM recorded design biomass vs summary,MATCH,12
+RSM recorded design protein vs summary,DISCREPANCY,3
+RSM recorded design protein vs summary,MATCH,10
+Reactor biomass SD,MATCH,6
+Reactor biomass from weights,MATCH,18
+Reactor biomass mean,MATCH,6
+Reactor matching-time protein yield,DISCREPANCY,5
+Reactor matching-time protein yield,NOT_CHECKABLE,1
+Reactor protein duplicate mean,MATCH,5
+Reactor results biomass mean,MATCH,6

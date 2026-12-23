@@ -1,0 +1,19 @@
+﻿severity,category,count
+High,Negative biomass,1
+Info,Possible rounding difference,8
+Review,Derivable missing biomass,1
+Review,Flask biomass mean,31
+Review,Flask biomass sample SD,11
+Review,Missing protein percentage,2
+Review,Missing/non-numeric measurement,1
+Review,Negative OD,14
+Review,Possible one-row protein yield misalignment,5
+Review,Protein g/L = matching biomass × protein % / 100,5
+Review,Protein percent replicate mean,3
+Review,Protein prediction not validated,1
+Review,RSM cross-validation incomplete,1
+Review,RSM recorded design biomass vs summary,1
+Review,RSM recorded design protein vs summary,3
+Review,Reactor matching-time protein yield,5
+Review,Unmeasured reactor placeholder,9
+Review,Unverified initial protein zero,1

@@ -1,0 +1,11 @@
+﻿series,concentration_percent,mortality_percent,source
+3h,0.0,0.0,J3:K3
+3h,1.0,8.36,J4:K4
+3h,3.0,43.61,J5:K5
+3h,5.0,99.51,J6:K6
+2h,0.0,0.0,M3:N3
+2h,1.0,30.65,M4:N4
+2h,2.0,42.4,M5:N5
+2h,3.0,63.34,M6:N6
+2h,4.0,98.85,M7:N7
+2h,5.0,100.0,M8:N8

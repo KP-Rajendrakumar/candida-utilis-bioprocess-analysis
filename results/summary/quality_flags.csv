@@ -1,0 +1,104 @@
+﻿sheet,source,category,severity,detail
+5.  Mutant test,V34,Missing/non-numeric measurement,Review,Expected flask biomass; not imputed.
+ 7.  RSM Nr2,N10,Negative biomass,High,Verify laboratory record.
+ 2. Media test Nr2,C76,Flask biomass sample SD,Review,"Recorded 0.057735027; recalculated 0.4163332. n=3/3, ddof=1."
+ 2. Media test Nr2,C77,Flask biomass sample SD,Review,"Recorded 0.15275252; recalculated 0.2. n=3/3, ddof=1."
+ 2. Media test Nr2,C78,Flask biomass sample SD,Review,"Recorded 0.4163332; recalculated 0.36055513. n=3/3, ddof=1."
+ 2. Media test Nr2,C79,Flask biomass sample SD,Review,"Recorded 0.56862407; recalculated 0.25166115. n=3/3, ddof=1."
+ 2. Media test Nr2,E63,Flask biomass mean,Review,Recorded 14.15; recalculated 14. Available measurements n=3/3; missing not imputed.
+ 2. Media test Nr2,F63,Flask biomass mean,Review,Recorded 13.9; recalculated 13.766667. Available measurements n=3/3; missing not imputed.
+ 2. Media test Nr2,G63,Flask biomass mean,Review,Recorded 14.25; recalculated 14.1. Available measurements n=3/3; missing not imputed.
+ 2. Media test Nr2,C80,Flask biomass sample SD,Review,"Recorded 0.25166115; recalculated 0.057735027. n=3/3, ddof=1."
+ 2. Media test Nr2,C81,Flask biomass sample SD,Review,"Recorded 0.2; recalculated 0.26457513. n=3/3, ddof=1."
+ 2. Media test Nr2,C82,Flask biomass sample SD,Review,"Recorded 0.55677644; recalculated 0.32145503. n=3/3, ddof=1."
+ 2. Media test Nr2,C83,Flask biomass sample SD,Review,"Recorded 0.7; recalculated 0.2081666. n=3/3, ddof=1."
+ 2. Media test Nr2,C84,Flask biomass sample SD,Review,"Recorded 0.36055513; recalculated 0.28867513. n=3/3, ddof=1."
+ 2. Media test Nr2,C85,Flask biomass sample SD,Review,"Recorded 0.30550505; recalculated 0.60827625. n=3/3, ddof=1."
+ 2. Media test Nr2,C86,Flask biomass sample SD,Review,"Recorded 0.30550505; recalculated 0.15275252. n=3/3, ddof=1."
+5.  Mutant test,J95,Flask biomass mean,Review,Recorded 22; recalculated 22.233333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K95,Flask biomass mean,Review,Recorded 25; recalculated 25.2. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L95,Flask biomass mean,Review,Recorded 29.1; recalculated 29.2. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,J103,Flask biomass mean,Review,Recorded 17.333333; recalculated 21.533333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K103,Flask biomass mean,Review,Recorded 17.6; recalculated 24.333333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L103,Flask biomass mean,Review,Recorded 19.233333; recalculated 28.1. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,J104,Flask biomass mean,Review,Recorded 19.6; recalculated 16.4. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K104,Flask biomass mean,Review,Recorded 20.833333; recalculated 16. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L104,Flask biomass mean,Review,Recorded 23.633333; recalculated 15.733333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,J105,Flask biomass mean,Review,Recorded 21.533333; recalculated 20.766667. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K105,Flask biomass mean,Review,Recorded 24.333333; recalculated 23.333333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L105,Flask biomass mean,Review,Recorded 28.1; recalculated 27.2. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,J106,Flask biomass mean,Review,Recorded 20.033333; recalculated 16.4. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K106,Flask biomass mean,Review,Recorded 21.633333; recalculated 15.3. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L106,Flask biomass mean,Review,Recorded 23.666667; recalculated 15.333333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,J107,Flask biomass mean,Review,Recorded 18.1; recalculated 21.366667. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K107,Flask biomass mean,Review,Recorded 18.833333; recalculated 23.766667. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L107,Flask biomass mean,Review,Recorded 19.833333; recalculated 26.8. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,J108,Flask biomass mean,Review,Recorded 16.4; recalculated 17.333333. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,K108,Flask biomass mean,Review,Recorded 16; recalculated 16.5. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,L108,Flask biomass mean,Review,Recorded 15.733333; recalculated 16.466667. Available measurements n=3/3; missing not imputed.
+ 6.  RSM Nr1,Q57,Flask biomass mean,Review,Recorded 18.7; recalculated 18.3. Available measurements n=3/3; missing not imputed.
+ 7.  RSM Nr2,O57,Flask biomass mean,Review,Recorded 16.5; recalculated 16.633333. Available measurements n=3/3; missing not imputed.
+ 7.  RSM Nr2,Q57,Flask biomass mean,Review,Recorded 23.75; recalculated 23.4. Available measurements n=3/3; missing not imputed.
+ 7.  RSM Nr2,P65,Flask biomass mean,Review,Recorded 14.6; recalculated 12.633333. Available measurements n=3/3; missing not imputed.
+9. Antifoam test,K55,Flask biomass mean,Review,Recorded 11.2; recalculated 11.466667. Available measurements n=3/3; missing not imputed.
+9. Antifoam test,L55,Flask biomass mean,Review,Recorded 10.35; recalculated 10.466667. Available measurements n=3/3; missing not imputed.
+9. Antifoam test,M55,Flask biomass mean,Review,Recorded 11; recalculated 11.166667. Available measurements n=3/3; missing not imputed.
+5.  Mutant test,V34,Derivable missing biomass,Review,Dry-weight candidate 15.2 g/L; see missing_biomass_sensitivity.csv; not imputed.
+5.  Mutant test,T94,Protein g/L = matching biomass × protein % / 100,Review,Recorded 10.96779; recalculated 11.00548. Conditional on percentage being dry biomass mass fraction; verify assay basis.
+5.  Mutant test,T100,Protein g/L = matching biomass × protein % / 100,Review,Recorded 10.7623; recalculated 10.4176. Conditional on percentage being dry biomass mass fraction; verify assay basis.
+5.  Mutant test,T101,Protein g/L = matching biomass × protein % / 100,Review,Recorded 10.224; recalculated 6.624. Conditional on percentage being dry biomass mass fraction; verify assay basis.
+ 6.  RSM Nr1,V57,Protein g/L = matching biomass × protein % / 100,Review,Recorded 7.32292; recalculated 7.16628. Conditional on percentage being dry biomass mass fraction; verify assay basis.
+ 7.  RSM Nr2,M92,Missing protein percentage,Review,No yield imputed.
+ 7.  RSM Nr2,M98,Missing protein percentage,Review,No yield imputed.
+ 7.  RSM Nr2,V57,Protein g/L = matching biomass × protein % / 100,Review,Recorded 9.64725; recalculated 9.50508. Conditional on percentage being dry biomass mass fraction; verify assay basis.
+ 6.  RSM Nr1,S61,Possible rounding difference,Info,Protein percent replicate mean: recorded 38.7; recalculated 38.666667. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 6.  RSM Nr1,S62,Possible rounding difference,Info,Protein percent replicate mean: recorded 39.8; recalculated 39.777778. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 6.  RSM Nr1,S63,Possible rounding difference,Info,Protein percent replicate mean: recorded 38.7; recalculated 38.666667. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 6.  RSM Nr1,S64,Possible rounding difference,Info,Protein percent replicate mean: recorded 37.1; recalculated 37.111111. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 6.  RSM Nr1,S65,Possible rounding difference,Info,Protein percent replicate mean: recorded 39; recalculated 38.977778. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 7.  RSM Nr2,S54,Protein percent replicate mean,Review,Recorded 37.67; recalculated 37.022222. n=3/3; compare reported and measured means.
+ 7.  RSM Nr2,S61,Possible rounding difference,Info,Protein percent replicate mean: recorded 42.8; recalculated 42.844444. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 7.  RSM Nr2,S62,Possible rounding difference,Info,Protein percent replicate mean: recorded 58.7; recalculated 58.733333. n=2/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 7.  RSM Nr2,S63,Possible rounding difference,Info,Protein percent replicate mean: recorded 39.9; recalculated 39.911111. n=3/3; compare reported and measured means. Difference is compatible with one-decimal rounding; source precision is not confirmed.
+ 7.  RSM Nr2,S64,Protein percent replicate mean,Review,Recorded 32.5; recalculated 30.533333. n=3/3; compare reported and measured means.
+ 7.  RSM Nr2,S65,Protein percent replicate mean,Review,Recorded 36.4; recalculated 34. n=3/3; compare reported and measured means.
+4. Effect of AA inhibitors,E38,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,F38,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,G38,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,E39,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,F39,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,G39,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,H39,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,E40,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,F40,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,G40,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,E41,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,F41,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,G41,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+4. Effect of AA inhibitors,H41,Negative OD,Review,Retain; may result from blank correction or measurement noise.
+ 10. Bioreactor 5 L,M38,Unverified initial protein zero,Review,Recorded zero; no duplicate assay shown. Not assumed to be a measured protein response.
+ 10. Bioreactor 5 L,N39,Reactor matching-time protein yield,Review,Recorded 1.4194; recalculated 6.2514. Conditional on protein % being dry biomass mass percentage; no correction to source.
+ 10. Bioreactor 5 L,N39,Possible one-row protein yield misalignment,Review,"Recorded yield matches previous measurement biomass × current protein % / 100, not current biomass. Review source formula/reference."
+ 10. Bioreactor 5 L,N40,Reactor matching-time protein yield,Review,Recorded 6.6447; recalculated 11.4918. Conditional on protein % being dry biomass mass percentage; no correction to source.
+ 10. Bioreactor 5 L,N40,Possible one-row protein yield misalignment,Review,"Recorded yield matches previous measurement biomass × current protein % / 100, not current biomass. Review source formula/reference."
+ 10. Bioreactor 5 L,N41,Reactor matching-time protein yield,Review,Recorded 12.040733; recalculated 10.527233. Conditional on protein % being dry biomass mass percentage; no correction to source.
+ 10. Bioreactor 5 L,N41,Possible one-row protein yield misalignment,Review,"Recorded yield matches previous measurement biomass × current protein % / 100, not current biomass. Review source formula/reference."
+ 10. Bioreactor 5 L,N42,Reactor matching-time protein yield,Review,Recorded 10.2664; recalculated 10.1844. Conditional on protein % being dry biomass mass percentage; no correction to source.
+ 10. Bioreactor 5 L,N42,Possible one-row protein yield misalignment,Review,"Recorded yield matches previous measurement biomass × current protein % / 100, not current biomass. Review source formula/reference."
+ 10. Bioreactor 5 L,N43,Reactor matching-time protein yield,Review,Recorded 10.8054; recalculated 10.4226. Conditional on protein % being dry biomass mass percentage; no correction to source.
+ 10. Bioreactor 5 L,N43,Possible one-row protein yield misalignment,Review,"Recorded yield matches previous measurement biomass × current protein % / 100, not current biomass. Review source formula/reference."
+ 10. Bioreactor 5 L,O29,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,O30,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,O31,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,R29,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,R30,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,R31,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,U29,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,U30,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 10. Bioreactor 5 L,U31,Unmeasured reactor placeholder,Review,No fermentation hour or dry weights; recorded value is not an observed zero.
+ 6.  RSM Nr1,H16,RSM recorded design protein vs summary,Review,Recorded 6.38; recalculated 6.4356. 
+ 6.  RSM Nr1,H22,RSM recorded design protein vs summary,Review,Recorded 6.85; recalculated 6.9252. 
+ 6.  RSM Nr1,G25,RSM recorded design biomass vs summary,Review,Recorded 19; recalculated 17.233333. 
+ 6.  RSM Nr1,H25,RSM recorded design protein vs summary,Review,Recorded 6.63; recalculated 6.721. 
+ 7.  RSM Nr2,recalculated_paired_protein_g_L,RSM cross-validation incomplete,Review,Run holdout 10/11; factor-setting holdout 10/11. Full RMSE left missing when any fold is unscorable.
+8. RSM Validation,E15,Protein prediction not validated,Review,"Predicted protein 9.604 g/L, no measured validation protein table."

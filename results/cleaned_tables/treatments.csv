@@ -1,0 +1,73 @@
+﻿sheet_id,sheet,group_id,treatment
+1, 1. Media test Nr1,1,Control
+1, 1. Media test Nr1,2,Glucose
+1, 1. Media test Nr1,3,Molasses
+1, 1. Media test Nr1,4,Glycerin
+2, 2. Media test Nr2,1,Medium 1
+2, 2. Media test Nr2,2,Medium 2
+2, 2. Media test Nr2,3,Medium 3
+2, 2. Media test Nr2,4,Medium 4
+2, 2. Media test Nr2,5,Medium 5
+2, 2. Media test Nr2,6,Medium 6
+2, 2. Media test Nr2,7,Medium 7
+2, 2. Media test Nr2,8,Medium 8
+2, 2. Media test Nr2,9,Medium 9
+2, 2. Media test Nr2,10,Medium 10
+2, 2. Media test Nr2,11,Medium 11
+2, 2. Media test Nr2,12,Medium 12
+5,5.  Mutant test,1,GA 8 | medium 1
+5,5.  Mutant test,2,GA 8 | medium 9
+5,5.  Mutant test,3,GA 9 | medium 1
+5,5.  Mutant test,4,GA 9 | medium 9
+5,5.  Mutant test,5,GA 17 | medium 1
+5,5.  Mutant test,6,GA 17 | medium 9
+5,5.  Mutant test,7,GA 22 | medium 1
+5,5.  Mutant test,8,GA 22 | medium 9
+5,5.  Mutant test,9,GA 24 | medium 1
+5,5.  Mutant test,10,GA 24 | medium 9
+5,5.  Mutant test,11,GA 29 | medium 1
+5,5.  Mutant test,12,GA 29 | medium 9
+5,5.  Mutant test,13,GA 31 | medium 1
+5,5.  Mutant test,14,GA 31 | medium 9
+5,5.  Mutant test,15,GA 39 | medium 1
+5,5.  Mutant test,16,GA 39 | medium 9
+5,5.  Mutant test,17,GA 41 | medium 1
+5,5.  Mutant test,18,GA 41 | medium 9
+6, 6.  RSM Nr1,1,Run 1
+6, 6.  RSM Nr1,2,Run 2
+6, 6.  RSM Nr1,3,Run 3
+6, 6.  RSM Nr1,4,Run 4
+6, 6.  RSM Nr1,5,Run 5
+6, 6.  RSM Nr1,6,Run 6
+6, 6.  RSM Nr1,7,Run 7
+6, 6.  RSM Nr1,8,Run 8
+6, 6.  RSM Nr1,9,Run 9
+6, 6.  RSM Nr1,10,Run 10
+6, 6.  RSM Nr1,11,Run 11
+6, 6.  RSM Nr1,12,Run 12
+6, 6.  RSM Nr1,13,Run 13
+7, 7.  RSM Nr2,1,Run 1
+7, 7.  RSM Nr2,2,Run 2
+7, 7.  RSM Nr2,3,Run 3
+7, 7.  RSM Nr2,4,Run 4
+7, 7.  RSM Nr2,5,Run 5
+7, 7.  RSM Nr2,6,Run 6
+7, 7.  RSM Nr2,7,Run 7
+7, 7.  RSM Nr2,8,Run 8
+7, 7.  RSM Nr2,9,Run 9
+7, 7.  RSM Nr2,10,Run 10
+7, 7.  RSM Nr2,11,Run 11
+7, 7.  RSM Nr2,12,Run 12
+7, 7.  RSM Nr2,13,Run 13
+8,8. RSM Validation,1,WT
+8,8. RSM Validation,2,GA_39
+9,9. Antifoam test,1,Without antifoam
+9,9. Antifoam test,2,J673A 0.1%
+9,9. Antifoam test,3,J673A 0.5%
+9,9. Antifoam test,4,J673A 1%
+9,9. Antifoam test,5,SB2121 0.1%
+9,9. Antifoam test,6,SB2121 0.5%
+9,9. Antifoam test,7,SB2121 1%
+9,9. Antifoam test,8,Antifoam C 0.1%
+9,9. Antifoam test,9,Antifoam C 0.5%
+9,9. Antifoam test,10,Antifoam C 1%
