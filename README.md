@@ -112,7 +112,11 @@ The experiments were conducted by researchers at Riga Technical University. Thei
 
 Palcevska, J., Raita, S., Kusnere, Z., & Geiba, Z. (2026). *Experimental dataset on mutant generation, amino acid inhibitor-based screening, and process optimization for enhanced protein and essential amino acid production in Candida utilis* (Version v3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19854128
 
-The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The raw file was renamed but its contents are unchanged; its MD5 checksum matches the Zenodo record. The tables, figures and reports are derived analyses, not the original researchers' interpretations or an endorsement by them. More details: [data source](data/README.md) and [dataset license](data/LICENSE.md). A separate license for the Python code has not been selected.
+The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The raw file was renamed but its contents are unchanged; its MD5 checksum matches the Zenodo record. The tables, figures and reports are derived analyses, not the original researchers' interpretations or an endorsement by them. More details: [data source](data/README.md) and [dataset license](data/LICENSE.md).
+
+## Code license
+
+The Python analysis code, including the code in the Google Colab notebook, is available under the [MIT License](LICENSE) to the extent that the project author holds the necessary rights. The MIT License applies to the analysis software only and does not replace the original dataset's CC BY 4.0 license or any third-party license. Please retain the dataset attribution when reusing the data or derived analyses.
 
 ## About me
 
