@@ -5,7 +5,7 @@
 
 ## Test scope
 
-- Executed the Python source from the [published notebook revision](https://github.com/Rajendrakumar10-max/candida-utilis-bioprocess-analysis/blob/7552dacf7662cddb5a15369e6c1fd42749f8142b/notebooks/candida_utilis_bioprocess_analysis.ipynb) using its local command-line entry point, without modifying the analysis code.
+- Executed the Python source from the [published notebook revision](https://github.com/KP-Rajendrakumar/candida-utilis-bioprocess-analysis/blob/7552dacf7662cddb5a15369e6c1fd42749f8142b/notebooks/candida_utilis_bioprocess_analysis.ipynb) using its local command-line entry point, without modifying the analysis code.
 - The source workbook matched the repository's raw workbook Git blob and the [published manifest](../results/summary/manifest.json): SHA-256 `0db1575b017cb2eef8a0091bf0c23cde5aba8681a3c774ce835b99268a420f2e`.
 - Compared the newly generated archive to the original output archive. The published output files had previously been verified against that archive.
 - Both archives passed ZIP integrity checks; all 57 entry names matched, including the unchanged copy of the original workbook.
